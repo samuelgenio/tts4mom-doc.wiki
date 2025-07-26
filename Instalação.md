@@ -21,5 +21,6 @@
 * **rate**: Velocidade da leitura;
 * **enable_debug**: Caso true, as capturas de telas serão salvas em um diretório do projeto.
 
-
+É possível adicionar mais vozes ao windows...
+[Método para obter vozes naturais.](https://puneet166.medium.com/how-to-added-more-speakers-and-voices-in-pyttsx3-offline-text-to-speech-812c83d14c13)
 
