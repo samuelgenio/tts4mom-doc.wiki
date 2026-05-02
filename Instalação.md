@@ -1,5 +1,5 @@
 ## Dependências
-### [Tesseract OCR](https://sourceforge.net/projects/tesseract-ocr.mirror/) or this [link](https://tesseract-ocr.github.io/tessdoc/Installation.html)
+### [Tesseract OCR](https://sourceforge.net/projects/tesseract-ocr.mirror/) ou esse [link](https://tesseract-ocr.github.io/tessdoc/Installation.html)
 1. Baixe e instale a versão 5.5.0 ou maior do  Tesseract para Windowns.
 2. Na instalação seleciona a linguagem preferida (no exemplo estamos escolhendo Portuguese)
 <img width="481" height="140" alt="image" src="https://github.com/user-attachments/assets/2ad74fd2-f934-4719-81c1-d3c38b472a21" />
@@ -24,3 +24,7 @@
 É possível adicionar mais vozes ao windows...
 [Método para obter vozes naturais.](https://puneet166.medium.com/how-to-added-more-speakers-and-voices-in-pyttsx3-offline-text-to-speech-812c83d14c13)
 
+## Comandos
+* h|H -> para narrar;
+* b|B -> para sair da aplicação
+* k|K -> para depurar
