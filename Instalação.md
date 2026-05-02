@@ -24,6 +24,17 @@
 É possível adicionar mais vozes ao windows...
 [Método para obter vozes naturais.](https://puneet166.medium.com/how-to-added-more-speakers-and-voices-in-pyttsx3-offline-text-to-speech-812c83d14c13)
 
+## Voz
+Para encontrar o ID das vozes no windows (PowerShell):
+```
+Add-Type -AssemblyName System.speech
+$synth = New-Object System.Speech.Synthesis.SpeechSynthesizer
+$synth.GetInstalledVoices() | foreach { $_.VoiceInfo.Name }
+```
+
+No arquivo .ini teremos algo assim: 
+**HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Speech\\Voices\\Tokens\\${Id}**
+
 ## Comandos
 * h|H -> para narrar;
 * b|B -> para sair da aplicação
